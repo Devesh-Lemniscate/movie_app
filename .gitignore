@@ -2,7 +2,9 @@
 
 # dependencies
 node_modules/
-
+.env
+starter-for-react-native/
+**/starter-for-react-native/
 # Expo
 .expo/
 dist/
